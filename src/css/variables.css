@@ -1,0 +1,36 @@
+:root {
+  --body-color: #fafafa;
+  --title-color: #1a1a1a;
+  --subtitle-color: #6b7280;
+  --nav-link-color: #374151;
+  --accent-color: #2563eb;
+  --accent-color-hover: #1d4ed8;
+  --accent-color-light: #3b82f6;
+  --negative-color: #ef4444;
+  --bg-hover: #f3f4f6;
+  --card-bg: #ffffff;
+  --border-color: #e5e7eb;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+  --shadow-lg: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+}
+
+.btn-primary {
+  --button-bg-color: #2563eb;
+  --button-text-color: #fff;
+}
+
+/* forms */
+input[type='text'],
+input[type='email'],
+input[type='password'],
+input[type='url'],
+textarea, select {
+  --input-bg-color: #fff;
+  --input-border-color: #d1d5db;
+  --input-border-focus: #2563eb;
+}
