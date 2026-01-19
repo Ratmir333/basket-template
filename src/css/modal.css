@@ -1,5 +1,5 @@
 .modal {
-  min-width: 900px;
+  min-width: 1200px;
   max-width: 90vw;
   border: 0;
   position: fixed;
@@ -194,3 +194,9 @@
   max-width: 384px;
 }
 
+.basket-container__list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}

@@ -41,12 +41,6 @@
   transform: translateX(0);
 }
 
-.basket-container__list {
-  flex: 1;
-  overflow-y: auto;
-  padding-right: 8px;
-  margin-top: 16px;
-}
 
 .basket-container__list::-webkit-scrollbar {
   width: 8px;

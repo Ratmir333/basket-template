@@ -12,3 +12,7 @@ export const CLOSE_MODAL = document.querySelector('#close-button')
 // Получение диалогового окна
 export const MODAL_BASKET = document.querySelector('#modal-basket')
 
+// Для корзины товаров
+export const BASKET_LIST = [];
+
+export const BASKET_LIST_CONTAINER = document.querySelector('.basket-container__list')
