@@ -1,5 +1,5 @@
 import { PRODUCTS_LIST, BASKET_LIST_CONTAINER } from './constants'
-import { handleAddToBasket } from './handlers'
+import { handleAddToBasket, handleDeleteFromBasket } from './handlers'
 
 
 
@@ -43,6 +43,21 @@ export const generateBasketTemplate = (data) => {
           <h3 class="product-name">${product?.name}</h3>
           <p class="product-category">${product?.category}</p>
           <p class="product-price">${product?.price}</p>
+          <button id="close-btn" class="button close-button">
+                <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="presentation"
+                  focusable="false" style="
+                      display: block;
+                      fill: none;
+                      height: 16px;
+                      width: 16px;
+                      stroke: currentcolor;
+                      stroke-width: 3;
+                      overflow: visible;
+                    ">
+                  <path d="m6 6 20 20"></path>
+                  <path d="m26 6-20 20"></path>
+                </svg>
+              </button>
         </div>
          <!-- Компонент степпер  -->
         <div class="counter">
@@ -76,4 +91,7 @@ export const generateBasketTemplate = (data) => {
     `
   })
   BASKET_LIST_CONTAINER.insertAdjacentHTML('beforeend', html)
+  handleDeleteFromBasket(data)
 }
+
+
