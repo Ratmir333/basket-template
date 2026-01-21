@@ -400,3 +400,10 @@ main {
 .p-48 {
   padding: 48px 0;
 }
+
+
+#close-btn {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+}
